@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo Mining Pool Node für Raspberry Pi 5 – Peercoin, DigiByte, eCash, BCH, BCHII | 0 % Gebühr</title>
+<meta name="description" content="Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe &amp; Co.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="DeepDance77">
+<meta name="theme-color" content="#0a3527">
+<link rel="canonical" href="https://deepdance77.github.io/">
+<link rel="alternate" hreflang="de" href="https://deepdance77.github.io/">
+<link rel="alternate" hreflang="en" href="https://deepdance77.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://deepdance77.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DeepDance Solo Pools">
+<meta property="og:title" content="Dein eigener Solo-Mining-Pool auf dem Raspberry Pi 5">
+<meta property="og:description" content="Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe &amp; Co.">
+<meta property="og:url" content="https://deepdance77.github.io/">
+<meta property="og:image" content="https://deepdance77.github.io/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://deepdance77.github.io/#site",
+   "url": "https://deepdance77.github.io/",
+   "name": "DeepDance Solo Pools",
+   "inLanguage": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://deepdance77.github.io/#author",
+   "name": "DeepDance77",
+   "url": "https://github.com/DeepDance77",
+   "sameAs": [
+    "https://github.com/DeepDance77"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://deepdance77.github.io/#page",
+   "url": "https://deepdance77.github.io/",
+   "name": "Solo Mining Pool Node für Raspberry Pi 5 – Peercoin, DigiByte, eCash, BCH, BCHII | 0 % Gebühr",
+   "description": "Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe & Co.",
+   "inLanguage": "de",
+   "isPartOf": {
+    "@id": "https://deepdance77.github.io/#site"
+   },
+   "author": {
+    "@id": "https://deepdance77.github.io/#author"
+   },
+   "dateModified": "2026-12-06"
+  },
+  {
+   "@type": "ItemList",
+   "name": "Fünf Coins, fünf Apps",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Peercoin Solo Pool",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
+      "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
+      "softwareVersion": "0.2.8",
+      "url": "https://github.com/DeepDance77/peercoin-solo-pool",
+      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "image": "https://deepdance77.github.io/icons/peercoin.svg",
+      "author": {
+       "@id": "https://deepdance77.github.io/#author"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "EUR"
+      },
+      "description": "Peercoin (PPC) Full Node (Peercoin Core 0.15.3) mit Stratum-V1-Solo-Mining-Pool, 0 % Gebühr, Stratum-Port 9876."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "DigiByte Solo Pool",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
+      "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
+      "softwareVersion": "0.1.0",
+      "url": "https://github.com/DeepDance77/digibyte-solo-pool",
+      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "image": "https://deepdance77.github.io/icons/digibyte.svg",
+      "author": {
+       "@id": "https://deepdance77.github.io/#author"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "EUR"
+      },
+      "description": "DigiByte (DGB) Full Node (DigiByte Core 9.26.7) mit Stratum-V1-Solo-Mining-Pool, 0 % Gebühr, Stratum-Port 9878."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "eCash Solo Pool",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
+      "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
+      "softwareVersion": "0.1.8",
+      "url": "https://github.com/DeepDance77/ecash-solo-pool",
+      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "image": "https://deepdance77.github.io/icons/ecash.svg",
+      "author": {
+       "@id": "https://deepdance77.github.io/#author"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "EUR"
+      },
+      "description": "eCash (XEC) Full Node (Bitcoin ABC 0.34.6) mit Stratum-V1-Solo-Mining-Pool, 0 % Gebühr, Stratum-Port 9877."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Bitcoin Cash Solo Pool",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
+      "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
+      "softwareVersion": "0.1.0",
+      "url": "https://github.com/DeepDance77/bitcoincash-solo-pool",
+      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "image": "https://deepdance77.github.io/icons/bitcoincash.svg",
+      "author": {
+       "@id": "https://deepdance77.github.io/#author"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "EUR"
+      },
+      "description": "Bitcoin Cash (BCH) Full Node (Bitcoin Cash Node 29.2.0) mit Stratum-V1-Solo-Mining-Pool, 0 % Gebühr, Stratum-Port 9879."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "SoftwareApplication",
+      "name": "Bitcoin Cash II Solo Pool",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
+      "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
+      "softwareVersion": "0.1.0",
+      "url": "https://github.com/DeepDance77/bch2-solo-pool",
+      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "image": "https://deepdance77.github.io/icons/bch2.svg",
+      "author": {
+       "@id": "https://deepdance77.github.io/#author"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "EUR"
+      },
+      "description": "Bitcoin Cash II (BCH2) Full Node (Bitcoin Cash II Core 27.0.4) mit Stratum-V1-Solo-Mining-Pool, 0 % Gebühr, Stratum-Port 9880."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "name": "So startest du",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Pi vorbereiten",
+     "text": "Raspberry Pi 5 mit 8 GB, eine SSD (NVMe empfohlen, die Blockchains sind groß) und umbrelOS oder 5tratumOS."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Store hinzufügen",
+     "text": "Öffne den App Store deines Systems und füge den Community-Store mit dieser URL hinzu: https://github.com/DeepDance77/peercoin-solo-pool-store"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "App installieren",
+     "text": "Wähle deinen Coin aus „DeepDance Solo Pools“ und installiere ihn. Die Node lädt dann die ganze Blockchain, das dauert Stunden bis Tage."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Miner verbinden",
+     "text": "Trag im Dashboard deine Auszahlungsadresse ein und richte deinen Miner auf den Pool:"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Was ist ein Solo-Mining-Pool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ein Pool, der nur für dich arbeitet. Er verteilt die Arbeit deiner eigenen Full Node an deine Miner. Findet einer davon einen gültigen Block, bekommst du die ganze Belohnung, statt sie mit anderen zu teilen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kostet das etwas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Die Apps sind für private, nichtkommerzielle Nutzung kostenlos, und es gibt keine Pool-Gebühr. 100 % der Block-Belohnung gehen an deine Adresse."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Läuft das auf einem Raspberry Pi 5 mit 8 GB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja, dafür sind die Apps gebaut (ARM64). Nimm eine SSD, am besten per NVMe, weil die Blockchains viel Platz brauchen. Die Apps laufen unter umbrelOS und 5tratumOS."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Welche Miner kann ich anschließen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Jeden SHA256d-Miner mit Stratum V1, zum Beispiel Bitaxe Gamma 601, NerdQAxe++, NerdAxe, Antminer oder Whatsminer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie installiere ich einen Solo-Pool unter umbrelOS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Füge im App Store den Community-Store https://github.com/DeepDance77/peercoin-solo-pool-store hinzu, installiere die App für deinen Coin, warte, bis die Node synchron ist, und trag im Dashboard deine Auszahlungsadresse ein."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie lange dauert die Synchronisation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Je nach Coin viele Stunden bis einige Tage. Der Pool verteilt erst Arbeit, wenn die Node synchron ist und eine Auszahlungsadresse eingetragen ist."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie hoch ist die Chance, einen Block zu finden?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Das hängt von deiner Hashrate im Verhältnis zur Gesamt-Hashrate des Netzes ab. Solo-Mining mit kleinen Minern ist eine Lotterie: Lange passiert nichts, und ein Treffer bringt die volle Belohnung."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kann ich mehrere Coins gleichzeitig minen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Du kannst alle fünf Apps parallel installieren, jede hat eigene Ports. Ein einzelner Miner arbeitet aber immer nur für einen Pool gleichzeitig."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top">
+  <a class="brand" href="https://deepdance77.github.io/"><img src="favicon.svg" alt="" width="28" height="28">DeepDance Solo Pools</a>
+  <nav><a href="en/" hreflang="en" lang="en" aria-label="English">EN</a><a href="https://github.com/DeepDance77/peercoin-solo-pool-store">GitHub</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="hero-text">
+    <p class="runs"><span class="dot" aria-hidden="true"></span>Läuft auf umbrelOS und 5tratumOS</p>
+    <h1>Dein eigener Solo-Mining-Pool auf dem Raspberry Pi 5</h1>
+    <p class="lead">Full Node und Stratum-Pool in einer App, für Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Kostenlos und ohne Pool-Gebühr: Findet dein Bitaxe oder NerdQAxe einen Block, geht die komplette Belohnung an deine Adresse.</p>
+    <div class="ctas">
+      <a class="btn primary" href="https://github.com/DeepDance77/peercoin-solo-pool-store">Store auf GitHub öffnen</a>
+      <button type="button" class="btn ghost copy" data-copy="https://github.com/DeepDance77/peercoin-solo-pool-store">Store-URL kopieren</button>
+    </div>
+  </div>
+  <div class="hero-visual"><svg class="hero-art" viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="art-title">
+<title id="art-title">Illustration: Bitaxe Gamma 601 und NerdQAxe++ senden Shares an einen Raspberry Pi 5 mit Solo-Pool</title>
+<defs>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2a4a"/><stop offset="1" stop-color="#3b1a52"/></linearGradient>
+  <linearGradient id="pi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a7a47"/><stop offset="1" stop-color="#1c5a33"/></linearGradient>
+  <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2622"/><stop offset="1" stop-color="#0f1714"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter>
+</defs>
+
+<!-- traces -->
+<g fill="none" stroke-linecap="round">
+  <path d="M262 146 C 330 146, 340 262, 404 262 L 452 262" stroke="#d9a441" stroke-width="5" opacity=".35"/>
+  <path d="M336 418 C 380 418, 392 312, 430 312 L 452 312" stroke="#d9a441" stroke-width="5" opacity=".35"/>
+  <path d="M566 214 L 566 150" stroke="#d9a441" stroke-width="5" opacity=".35"/>
+  <path d="M262 146 C 330 146, 340 262, 404 262 L 452 262" stroke="#f3c868" stroke-width="2"/>
+  <path d="M336 418 C 380 418, 392 312, 430 312 L 452 312" stroke="#f3c868" stroke-width="2"/>
+  <path d="M566 214 L 566 150" stroke="#f3c868" stroke-width="2" stroke-dasharray="4 6"/>
+</g>
+<g class="pulses">
+  <circle r="5" fill="#fff2c9"><animateMotion dur="2.4s" repeatCount="indefinite" path="M262 146 C 330 146, 340 262, 404 262 L 452 262"/></circle>
+  <circle r="5" fill="#fff2c9"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M262 146 C 330 146, 340 262, 404 262 L 452 262"/></circle>
+  <circle r="6" fill="#fff2c9"><animateMotion dur="1.9s" begin="-.4s" repeatCount="indefinite" path="M336 418 C 380 418, 392 312, 430 312 L 452 312"/></circle>
+  <circle r="6" fill="#fff2c9"><animateMotion dur="1.9s" begin="-1.35s" repeatCount="indefinite" path="M336 418 C 380 418, 392 312, 430 312 L 452 312"/></circle>
+</g>
+
+<!-- block -->
+<g transform="translate(566 92)">
+  <circle r="70" fill="url(#glow)" class="block-glow"/>
+  <g class="block">
+    <path d="M0 -40 L38 -20 L0 0 L-38 -20Z" fill="#f3c868"/>
+    <path d="M-38 -20 L0 0 L0 42 L-38 22Z" fill="#c78f2c"/>
+    <path d="M38 -20 L0 0 L0 42 L38 22Z" fill="#a8741d"/>
+    <path d="M0 -40 L38 -20 L0 0 L-38 -20Z M-38 -20 L0 0 L0 42 M38 -20 L0 0" fill="none" stroke="#fff2c9" stroke-width="1.5" opacity=".6"/>
+  </g>
+  <text x="-60" y="-8" text-anchor="end" class="art-label strong">Block gefunden</text>
+  <text x="-60" y="14" text-anchor="end" class="art-label">100 % an deine Adresse</text>
+</g>
+
+<!-- Bitaxe Gamma 601 -->
+<g filter="url(#soft)">
+  <rect x="28" y="44" width="234" height="200" rx="14" fill="url(#dark)" stroke="#d9a441" stroke-opacity=".5" stroke-width="1.5"/>
+  <circle cx="40" cy="56" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="40" cy="56" r="3" fill="#06110d"/><circle cx="250" cy="56" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="250" cy="56" r="3" fill="#06110d"/><circle cx="40" cy="232" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="40" cy="232" r="3" fill="#06110d"/><circle cx="250" cy="232" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="250" cy="232" r="3" fill="#06110d"/>
+  <rect x="42" y="66" width="86" height="50" rx="4" fill="#05080a" stroke="#2f3b37"/>
+  <text x="49" y="86" class="oled">1.2 TH/s</text>
+  <text x="49" y="104" class="oled small">BM1370 52°C</text>
+  <rect x="46" y="134" width="58" height="62" rx="3" fill="#b9bcb6"/>
+  <rect x="50" y="138" width="50" height="40" rx="2" fill="#d6d8d2"/>
+  <rect x="50" y="186" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="58" y="186" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="66" y="186" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="74" y="186" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="82" y="186" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="90" y="186" width="6" height="3" rx=".6" fill="#c9c3b0"/>
+  <rect x="40" y="214" width="26" height="14" rx="3" fill="#9aa09a"/>
+  <rect x="74" y="216" width="18" height="10" rx="2" fill="#30302c"/>
+  <g transform="translate(182 140)"><rect x="-66" y="-66" width="132" height="132" rx="12" fill="#18201d" stroke="#2c3833"/><circle cx="-57" cy="-57" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="57" cy="-57" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="-57" cy="57" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="57" cy="57" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle r="56" fill="#0c1210"/><g class="fan fan-a"><path d="M0 -10.1 C 19.6 -25.2 30.8 -47.6 6.7 -51.5 C -6.7 -39.2 -4.5 -22.4 0 -10.1Z" transform="rotate(0.0)" fill="#2b3632"/><path d="M0 -10.1 C 19.6 -25.2 30.8 -47.6 6.7 -51.5 C -6.7 -39.2 -4.5 -22.4 0 -10.1Z" transform="rotate(51.4)" fill="#2b3632"/><path d="M0 -10.1 C 19.6 -25.2 30.8 -47.6 6.7 -51.5 C -6.7 -39.2 -4.5 -22.4 0 -10.1Z" transform="rotate(102.9)" fill="#2b3632"/><path d="M0 -10.1 C 19.6 -25.2 30.8 -47.6 6.7 -51.5 C -6.7 -39.2 -4.5 -22.4 0 -10.1Z" transform="rotate(154.3)" fill="#2b3632"/><path d="M0 -10.1 C 19.6 -25.2 30.8 -47.6 6.7 -51.5 C -6.7 -39.2 -4.5 -22.4 0 -10.1Z" transform="rotate(205.7)" fill="#2b3632"/><path d="M0 -10.1 C 19.6 -25.2 30.8 -47.6 6.7 -51.5 C -6.7 -39.2 -4.5 -22.4 0 -10.1Z" transform="rotate(257.1)" fill="#2b3632"/><path d="M0 -10.1 C 19.6 -25.2 30.8 -47.6 6.7 -51.5 C -6.7 -39.2 -4.5 -22.4 0 -10.1Z" transform="rotate(308.6)" fill="#2b3632"/></g><circle r="11.2" fill="#141b18" stroke="#33413b"/><circle r="4.5" fill="#d9a441" opacity=".8"/></g>
+  <circle cx="114" cy="226" r="4" class="led"/>
+</g>
+<text x="28" y="270" class="art-label strong">Bitaxe Gamma 601</text>
+
+<!-- NerdQAxe++ -->
+<g filter="url(#soft)">
+  <rect x="20" y="300" width="316" height="226" rx="14" fill="url(#dark)" stroke="#d9a441" stroke-opacity=".5" stroke-width="1.5"/>
+  <circle cx="32" cy="312" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="32" cy="312" r="3" fill="#06110d"/><circle cx="324" cy="312" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="324" cy="312" r="3" fill="#06110d"/><circle cx="32" cy="514" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="32" cy="514" r="3" fill="#06110d"/><circle cx="324" cy="514" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="324" cy="514" r="3" fill="#06110d"/>
+  <rect x="40" y="328" width="112" height="66" rx="5" fill="#05080a" stroke="#2f3b37"/>
+  <rect x="45" y="333" width="102" height="56" rx="3" fill="url(#screen)"/>
+  <text x="52" y="356" class="tft">4.8 TH/s</text>
+  <g fill="#7fe3ff" opacity=".85">
+    <rect x="52" y="376" width="8" height="7"/><rect x="63" y="371" width="8" height="12"/><rect x="74" y="374" width="8" height="9"/>
+    <rect x="85" y="367" width="8" height="16"/><rect x="96" y="369" width="8" height="14"/><rect x="107" y="364" width="8" height="19"/>
+    <rect x="118" y="366" width="8" height="17"/><rect x="129" y="362" width="8" height="21"/>
+  </g>
+  <g fill="#c9c3b0">
+    <rect x="42" y="414" width="22" height="22" rx="2"/><rect x="72" y="414" width="22" height="22" rx="2"/>
+    <rect x="102" y="414" width="22" height="22" rx="2"/><rect x="132" y="414" width="22" height="22" rx="2"/>
+  </g>
+  <rect x="44" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="56" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="68" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="80" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="92" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="104" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="116" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="128" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/><rect x="140" y="448" width="6" height="3" rx=".6" fill="#c9c3b0"/>
+  <rect x="40" y="476" width="44" height="22" rx="3" fill="#30302c"/>
+  <rect x="92" y="480" width="20" height="14" rx="2" fill="#9aa09a"/>
+  <g transform="translate(246 414)"><rect x="-80" y="-80" width="160" height="160" rx="12" fill="#18201d" stroke="#2c3833"/><circle cx="-71" cy="-71" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="71" cy="-71" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="-71" cy="71" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="71" cy="71" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle r="70" fill="#0c1210"/><g class="fan fan-b"><path d="M0 -12.6 C 24.5 -31.5 38.5 -59.5 8.4 -64.4 C -8.4 -49.0 -5.6 -28.0 0 -12.6Z" transform="rotate(0.0)" fill="#2b3632"/><path d="M0 -12.6 C 24.5 -31.5 38.5 -59.5 8.4 -64.4 C -8.4 -49.0 -5.6 -28.0 0 -12.6Z" transform="rotate(51.4)" fill="#2b3632"/><path d="M0 -12.6 C 24.5 -31.5 38.5 -59.5 8.4 -64.4 C -8.4 -49.0 -5.6 -28.0 0 -12.6Z" transform="rotate(102.9)" fill="#2b3632"/><path d="M0 -12.6 C 24.5 -31.5 38.5 -59.5 8.4 -64.4 C -8.4 -49.0 -5.6 -28.0 0 -12.6Z" transform="rotate(154.3)" fill="#2b3632"/><path d="M0 -12.6 C 24.5 -31.5 38.5 -59.5 8.4 -64.4 C -8.4 -49.0 -5.6 -28.0 0 -12.6Z" transform="rotate(205.7)" fill="#2b3632"/><path d="M0 -12.6 C 24.5 -31.5 38.5 -59.5 8.4 -64.4 C -8.4 -49.0 -5.6 -28.0 0 -12.6Z" transform="rotate(257.1)" fill="#2b3632"/><path d="M0 -12.6 C 24.5 -31.5 38.5 -59.5 8.4 -64.4 C -8.4 -49.0 -5.6 -28.0 0 -12.6Z" transform="rotate(308.6)" fill="#2b3632"/></g><circle r="14.0" fill="#141b18" stroke="#33413b"/><circle r="5.6" fill="#d9a441" opacity=".8"/></g>
+  <circle cx="126" cy="490" r="4" class="led"/>
+</g>
+<text x="20" y="550" class="art-label strong">NerdQAxe++</text>
+
+<!-- Raspberry Pi 5 -->
+<g filter="url(#soft)">
+  <rect x="452" y="214" width="232" height="156" rx="12" fill="url(#pi)" stroke="#d9a441" stroke-opacity=".6" stroke-width="1.5"/>
+  <circle cx="463" cy="225" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="463" cy="225" r="3" fill="#06110d"/><circle cx="673" cy="225" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="673" cy="225" r="3" fill="#06110d"/><circle cx="463" cy="359" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="463" cy="359" r="3" fill="#06110d"/><circle cx="673" cy="359" r="6" fill="none" stroke="#d9a441" stroke-width="3"/><circle cx="673" cy="359" r="3" fill="#06110d"/>
+  <g fill="#e1b85a"><rect x="476.0" y="226" width="5" height="5"/><rect x="476.0" y="234" width="5" height="5"/><rect x="484.6" y="226" width="5" height="5"/><rect x="484.6" y="234" width="5" height="5"/><rect x="493.2" y="226" width="5" height="5"/><rect x="493.2" y="234" width="5" height="5"/><rect x="501.8" y="226" width="5" height="5"/><rect x="501.8" y="234" width="5" height="5"/><rect x="510.4" y="226" width="5" height="5"/><rect x="510.4" y="234" width="5" height="5"/><rect x="519.0" y="226" width="5" height="5"/><rect x="519.0" y="234" width="5" height="5"/><rect x="527.6" y="226" width="5" height="5"/><rect x="527.6" y="234" width="5" height="5"/><rect x="536.2" y="226" width="5" height="5"/><rect x="536.2" y="234" width="5" height="5"/><rect x="544.8" y="226" width="5" height="5"/><rect x="544.8" y="234" width="5" height="5"/><rect x="553.4" y="226" width="5" height="5"/><rect x="553.4" y="234" width="5" height="5"/><rect x="562.0" y="226" width="5" height="5"/><rect x="562.0" y="234" width="5" height="5"/><rect x="570.6" y="226" width="5" height="5"/><rect x="570.6" y="234" width="5" height="5"/><rect x="579.2" y="226" width="5" height="5"/><rect x="579.2" y="234" width="5" height="5"/><rect x="587.8" y="226" width="5" height="5"/><rect x="587.8" y="234" width="5" height="5"/><rect x="596.4" y="226" width="5" height="5"/><rect x="596.4" y="234" width="5" height="5"/><rect x="605.0" y="226" width="5" height="5"/><rect x="605.0" y="234" width="5" height="5"/><rect x="613.6" y="226" width="5" height="5"/><rect x="613.6" y="234" width="5" height="5"/><rect x="622.2" y="226" width="5" height="5"/><rect x="622.2" y="234" width="5" height="5"/><rect x="630.8" y="226" width="5" height="5"/><rect x="630.8" y="234" width="5" height="5"/><rect x="639.4" y="226" width="5" height="5"/><rect x="639.4" y="234" width="5" height="5"/></g>
+  <rect x="474" y="248" width="70" height="70" rx="6" fill="#121a17" stroke="#2c3833"/>
+  <g transform="translate(509 283)"><rect x="-36" y="-36" width="72" height="72" rx="12" fill="#18201d" stroke="#2c3833"/><circle cx="-27" cy="-27" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="27" cy="-27" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="-27" cy="27" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle cx="27" cy="27" r="3.2" fill="#0a0f0d" stroke="#3a4842"/><circle r="26" fill="#0c1210"/><g class="fan fan-c"><path d="M0 -4.7 C 9.1 -11.7 14.3 -22.1 3.1 -23.9 C -3.1 -18.2 -2.1 -10.4 0 -4.7Z" transform="rotate(0.0)" fill="#2b3632"/><path d="M0 -4.7 C 9.1 -11.7 14.3 -22.1 3.1 -23.9 C -3.1 -18.2 -2.1 -10.4 0 -4.7Z" transform="rotate(51.4)" fill="#2b3632"/><path d="M0 -4.7 C 9.1 -11.7 14.3 -22.1 3.1 -23.9 C -3.1 -18.2 -2.1 -10.4 0 -4.7Z" transform="rotate(102.9)" fill="#2b3632"/><path d="M0 -4.7 C 9.1 -11.7 14.3 -22.1 3.1 -23.9 C -3.1 -18.2 -2.1 -10.4 0 -4.7Z" transform="rotate(154.3)" fill="#2b3632"/><path d="M0 -4.7 C 9.1 -11.7 14.3 -22.1 3.1 -23.9 C -3.1 -18.2 -2.1 -10.4 0 -4.7Z" transform="rotate(205.7)" fill="#2b3632"/><path d="M0 -4.7 C 9.1 -11.7 14.3 -22.1 3.1 -23.9 C -3.1 -18.2 -2.1 -10.4 0 -4.7Z" transform="rotate(257.1)" fill="#2b3632"/><path d="M0 -4.7 C 9.1 -11.7 14.3 -22.1 3.1 -23.9 C -3.1 -18.2 -2.1 -10.4 0 -4.7Z" transform="rotate(308.6)" fill="#2b3632"/></g><circle r="5.2" fill="#141b18" stroke="#33413b"/><circle r="2.1" fill="#d9a441" opacity=".8"/></g>
+  <rect x="560" y="258" width="38" height="38" rx="3" fill="#1b1d1c"/>
+  <rect x="566" y="264" width="26" height="26" rx="2" fill="#2a2c2b"/>
+  <rect x="560" y="306" width="30" height="22" rx="2" fill="#1b1d1c"/>
+  <rect x="650" y="236" width="40" height="30" rx="2" fill="#c7cbc6"/>
+  <rect x="650" y="272" width="40" height="30" rx="2" fill="#c7cbc6"/>
+  <rect x="650" y="308" width="40" height="34" rx="2" fill="#c7cbc6"/>
+  <rect x="470" y="340" width="54" height="16" rx="3" fill="#0f1a14" stroke="#3a5a46"/>
+  <text x="476" y="352" class="silk">NVMe SSD</text>
+  <circle cx="606" cy="352" r="4" class="led"/>
+</g>
+<text x="452" y="396" class="art-label strong">Raspberry Pi 5, 8 GB</text>
+<text x="452" y="418" class="art-label">umbrelOS / 5tratumOS</text>
+</svg></div>
+</section>
+
+<section class="apps" id="apps">
+  <h2>Fünf Coins, fünf Apps</h2>
+  <p class="intro">Jede App bringt eine eigene Full Node und einen Stratum-V1-Solo-Pool für SHA256d-Miner mit. Alle fünf laufen nebeneinander auf demselben Pi, jede mit eigenen Ports.</p>
+  <div class="tablewrap"><table>
+  <thead><tr><th scope="col">Coin</th><th scope="col">Full Node</th><th scope="col">Stratum-Port</th><th scope="col">Dashboard</th><th scope="col">Version</th><th scope="col"></th></tr></thead>
+  <tbody><tr>
+  <th scope="row"><img src="icons/peercoin.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">Peercoin<small>PPC</small></span></th>
+  <td data-l="Full Node">Peercoin Core 0.15.3</td>
+  <td data-l="Stratum-Port"><code>9876</code></td>
+  <td data-l="Dashboard"><code>8780</code></td>
+  <td data-l="Version">0.2.8</td>
+  <td class="links"><a href="https://github.com/DeepDance77/peercoin-solo-pool">Code</a><a href="https://github.com/DeepDance77/peercoin-solo-pool/issues">Fehler melden</a></td>
+</tr><tr>
+  <th scope="row"><img src="icons/digibyte.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">DigiByte<small>DGB</small><span class="note">Nur der SHA256d-Algorithmus von DigiByte.</span></span></th>
+  <td data-l="Full Node">DigiByte Core 9.26.7</td>
+  <td data-l="Stratum-Port"><code>9878</code></td>
+  <td data-l="Dashboard"><code>8782</code></td>
+  <td data-l="Version">0.1.0</td>
+  <td class="links"><a href="https://github.com/DeepDance77/digibyte-solo-pool">Code</a><a href="https://github.com/DeepDance77/digibyte-solo-pool/issues">Fehler melden</a></td>
+</tr><tr>
+  <th scope="row"><img src="icons/ecash.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">eCash<small>XEC</small></span></th>
+  <td data-l="Full Node">Bitcoin ABC 0.34.6</td>
+  <td data-l="Stratum-Port"><code>9877</code></td>
+  <td data-l="Dashboard"><code>8781</code></td>
+  <td data-l="Version">0.1.8</td>
+  <td class="links"><a href="https://github.com/DeepDance77/ecash-solo-pool">Code</a><a href="https://github.com/DeepDance77/ecash-solo-pool/issues">Fehler melden</a></td>
+</tr><tr>
+  <th scope="row"><img src="icons/bitcoincash.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">Bitcoin Cash<small>BCH</small></span></th>
+  <td data-l="Full Node">Bitcoin Cash Node 29.2.0</td>
+  <td data-l="Stratum-Port"><code>9879</code></td>
+  <td data-l="Dashboard"><code>8783</code></td>
+  <td data-l="Version">0.1.0</td>
+  <td class="links"><a href="https://github.com/DeepDance77/bitcoincash-solo-pool">Code</a><a href="https://github.com/DeepDance77/bitcoincash-solo-pool/issues">Fehler melden</a></td>
+</tr><tr>
+  <th scope="row"><img src="icons/bch2.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">Bitcoin Cash II<small>BCH2</small><span class="note">Junges Projekt (Start 2026), der Wert eines Blocks ist unsicher.</span></span></th>
+  <td data-l="Full Node">Bitcoin Cash II Core 27.0.4</td>
+  <td data-l="Stratum-Port"><code>9880</code></td>
+  <td data-l="Dashboard"><code>8784</code></td>
+  <td data-l="Version">0.1.0</td>
+  <td class="links"><a href="https://github.com/DeepDance77/bch2-solo-pool">Code</a><a href="https://github.com/DeepDance77/bch2-solo-pool/issues">Fehler melden</a></td>
+</tr></tbody>
+  </table></div>
+</section>
+
+<section class="fee">
+  <p class="zero" aria-hidden="true">0&#8239;%</p>
+  <div><h2>Keine Gebühr. Kein Teilen.</h2><p>Das ist echtes Solo-Mining: Es gibt keine Pool-Gebühr und keine geteilte Auszahlung. Die Block-Belohnung landet direkt über die Coinbase bei der Adresse, die du im Dashboard einträgst.</p><p>Ich nehme nichts, auch nicht, wenn du einen Block findest. Die Apps fragen nie nach privaten Schlüsseln und speichern keine.</p></div>
+</section>
+
+<section class="steps" id="start">
+  <h2>So startest du</h2>
+  <ol><li><h3>Pi vorbereiten</h3><p>Raspberry Pi 5 mit 8 GB, eine SSD (NVMe empfohlen, die Blockchains sind groß) und umbrelOS oder 5tratumOS.</p></li><li><h3>Store hinzufügen</h3><p>Öffne den App Store deines Systems und füge den Community-Store mit dieser URL hinzu:</p><div class="urlbox"><code>https://github.com/DeepDance77/peercoin-solo-pool-store</code><button type="button" class="copy" data-copy="https://github.com/DeepDance77/peercoin-solo-pool-store">Store-URL kopieren</button></div></li><li><h3>App installieren</h3><p>Wähle deinen Coin aus „DeepDance Solo Pools“ und installiere ihn. Die Node lädt dann die ganze Blockchain, das dauert Stunden bis Tage.</p></li><li><h3>Miner verbinden</h3><p>Trag im Dashboard deine Auszahlungsadresse ein und richte deinen Miner auf den Pool:</p><pre class="conf"><span class="k">URL</span>       stratum+tcp://&lt;IP-des-Pi&gt;:&lt;Port&gt;
+<span class="k">Benutzer</span>  &lt;Adresse&gt;.&lt;Workername&gt;
+<span class="k">Passwort</span>  x</pre><ul class="ports"><li><span>Peercoin</span><code>9876</code><span class="addr">PPC-Adresse</span></li><li><span>DigiByte</span><code>9878</code><span class="addr">DGB-Adresse (D…, S… oder dgb1…)</span></li><li><span>eCash</span><code>9877</code><span class="addr">XEC-Adresse ohne „ecash:“</span></li><li><span>Bitcoin Cash</span><code>9879</code><span class="addr">BCH-Adresse ohne „bitcoincash:“</span></li><li><span>Bitcoin Cash II</span><code>9880</code><span class="addr">BCH2-Adresse ohne „bitcoincashii:“</span></li></ul></li></ol>
+</section>
+
+<section class="split">
+  <div><h2>Für deine Home-Miner</h2><p>Jeder SHA256d-Miner mit Stratum V1 funktioniert: Bitaxe Gamma 601 (BM1370, rund 1,2 TH/s), NerdQAxe++ (vier BM1370-Chips), NerdAxe, Antminer, Whatsminer oder CGMiner.</p></div>
+  <div><h2>Ehrlicher Status</h2><p>Die Apps sind neu und aktiv gepflegt, aktuell als Beta. Die Nodes laufen mit aktuellen Versionen, und was geprüft ist und was noch offen ist, steht offen im jeweiligen Repository. Wenn etwas fehlt oder nicht funktioniert, melde es bitte per Issue. Ich kümmere mich darum.</p><p class="warn">Das Dashboard gehört ins Heimnetz. Gib seinen Port nie ins Internet frei.</p></div>
+</section>
+
+<section class="more">
+  <h2>Dein Coin fehlt?</h2>
+  <p>Ich baue gern weitere Solo-Pool-Nodes. Schreib einfach, welchen SHA256d-Coin du brauchst.</p>
+  <a class="btn primary" href="https://github.com/DeepDance77/peercoin-solo-pool-store/issues/new?title=Coin-Wunsch%3A%20">Coin vorschlagen</a>
+</section>
+
+<section class="faq" id="faq">
+  <h2>Häufige Fragen</h2>
+  <details><summary>Was ist ein Solo-Mining-Pool?</summary><p>Ein Pool, der nur für dich arbeitet. Er verteilt die Arbeit deiner eigenen Full Node an deine Miner. Findet einer davon einen gültigen Block, bekommst du die ganze Belohnung, statt sie mit anderen zu teilen.</p></details><details><summary>Kostet das etwas?</summary><p>Nein. Die Apps sind für private, nichtkommerzielle Nutzung kostenlos, und es gibt keine Pool-Gebühr. 100 % der Block-Belohnung gehen an deine Adresse.</p></details><details><summary>Läuft das auf einem Raspberry Pi 5 mit 8 GB?</summary><p>Ja, dafür sind die Apps gebaut (ARM64). Nimm eine SSD, am besten per NVMe, weil die Blockchains viel Platz brauchen. Die Apps laufen unter umbrelOS und 5tratumOS.</p></details><details><summary>Welche Miner kann ich anschließen?</summary><p>Jeden SHA256d-Miner mit Stratum V1, zum Beispiel Bitaxe Gamma 601, NerdQAxe++, NerdAxe, Antminer oder Whatsminer.</p></details><details><summary>Wie installiere ich einen Solo-Pool unter umbrelOS?</summary><p>Füge im App Store den Community-Store https://github.com/DeepDance77/peercoin-solo-pool-store hinzu, installiere die App für deinen Coin, warte, bis die Node synchron ist, und trag im Dashboard deine Auszahlungsadresse ein.</p></details><details><summary>Wie lange dauert die Synchronisation?</summary><p>Je nach Coin viele Stunden bis einige Tage. Der Pool verteilt erst Arbeit, wenn die Node synchron ist und eine Auszahlungsadresse eingetragen ist.</p></details><details><summary>Wie hoch ist die Chance, einen Block zu finden?</summary><p>Das hängt von deiner Hashrate im Verhältnis zur Gesamt-Hashrate des Netzes ab. Solo-Mining mit kleinen Minern ist eine Lotterie: Lange passiert nichts, und ein Treffer bringt die volle Belohnung.</p></details><details><summary>Kann ich mehrere Coins gleichzeitig minen?</summary><p>Du kannst alle fünf Apps parallel installieren, jede hat eigene Ports. Ein einzelner Miner arbeitet aber immer nur für einen Pool gleichzeitig.</p></details>
+</section>
+</main>
+<footer>
+  <p>Kostenlos für private, nichtkommerzielle Nutzung (PolyForm Strict License 1.0.0).</p>
+  <p>Unabhängiges Projekt. Kein offizielles Produkt von Umbrel, 5tratumOS, Bitaxe, NerdQAxe, Raspberry Pi oder den Coin-Projekten.</p>
+  <p>Stand: <time datetime="2026-12-06">2026-12-06</time></p>
+  <p><a href="https://github.com/DeepDance77/peercoin-solo-pool-store">github.com/DeepDance77/peercoin-solo-pool-store</a></p>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const toast=document.querySelector('.toast');
+  try{await navigator.clipboard.writeText(b.dataset.copy);toast.textContent="Store-URL kopiert";}
+  catch(e){toast.textContent=b.dataset.copy;}
+  toast.classList.add('on');clearTimeout(window.__t);window.__t=setTimeout(()=>toast.classList.remove('on'),2200);
+}));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('svg').forEach(s=>s.pauseAnimations&&s.pauseAnimations());}
+</script>
+</body>
+</html>
