@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solo Mining Pool Node für Raspberry Pi 5 – Peercoin, DigiByte, eCash, BCH, BCHII | 0 % Gebühr</title>
-<meta name="description" content="Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe &amp; Co.">
+<title>Solo Mining Pool Node für Raspberry Pi 5 – Bitcoin, Peercoin, DigiByte, eCash, BCH, BCHII | 0 % Gebühr</title>
+<meta name="description" content="Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Bitcoin, Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe &amp; Co.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="DeepDance77">
 <meta name="theme-color" content="#0a3527">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeepDance Solo Pools">
 <meta property="og:title" content="Dein eigener Solo-Mining-Pool auf dem Raspberry Pi 5">
-<meta property="og:description" content="Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe &amp; Co.">
+<meta property="og:description" content="Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Bitcoin, Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe &amp; Co.">
 <meta property="og:url" content="https://deepdance77.github.io/">
 <meta property="og:image" content="https://deepdance77.github.io/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -52,8 +52,8 @@
    "@type": "WebPage",
    "@id": "https://deepdance77.github.io/#page",
    "url": "https://deepdance77.github.io/",
-   "name": "Solo Mining Pool Node für Raspberry Pi 5 – Peercoin, DigiByte, eCash, BCH, BCHII | 0 % Gebühr",
-   "description": "Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe & Co.",
+   "name": "Solo Mining Pool Node für Raspberry Pi 5 – Bitcoin, Peercoin, DigiByte, eCash, BCH, BCHII | 0 % Gebühr",
+   "description": "Kostenlose Solo-Mining-Pool-Nodes für den Raspberry Pi 5 (8 GB) unter umbrelOS und 5tratumOS: Bitcoin, Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Keine Pool-Gebühr, 100 % Block-Belohnung für dich. Für Bitaxe, NerdQAxe & Co.",
    "inLanguage": "de",
    "isPartOf": {
     "@id": "https://deepdance77.github.io/#site"
@@ -61,24 +61,48 @@
    "author": {
     "@id": "https://deepdance77.github.io/#author"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-07"
   },
   {
    "@type": "ItemList",
-   "name": "Fünf Coins, fünf Apps",
+   "name": "Sechs Coins, sechs Apps",
    "itemListElement": [
     {
      "@type": "ListItem",
      "position": 1,
      "item": {
       "@type": "SoftwareApplication",
+      "name": "Bitcoin Solo Pool",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
+      "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
+      "softwareVersion": "0.1.2",
+      "url": "https://github.com/DeepDance77/bitcoin-solo-pool",
+      "downloadUrl": "https://github.com/DeepDance77/deepdance-solo-pools-store",
+      "image": "https://deepdance77.github.io/icons/bitcoin.svg",
+      "author": {
+       "@id": "https://deepdance77.github.io/#author"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "0",
+       "priceCurrency": "EUR"
+      },
+      "description": "Bitcoin (BTC) Full Node (Bitcoin Core 32.1) mit Stratum-V1-Solo-Mining-Pool, 0 % Gebühr, Stratum-Port 9881."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "SoftwareApplication",
       "name": "Peercoin Solo Pool",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
       "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
-      "softwareVersion": "0.2.8",
+      "softwareVersion": "0.2.10",
       "url": "https://github.com/DeepDance77/peercoin-solo-pool",
-      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "downloadUrl": "https://github.com/DeepDance77/deepdance-solo-pools-store",
       "image": "https://deepdance77.github.io/icons/peercoin.svg",
       "author": {
        "@id": "https://deepdance77.github.io/#author"
@@ -93,16 +117,16 @@
     },
     {
      "@type": "ListItem",
-     "position": 2,
+     "position": 3,
      "item": {
       "@type": "SoftwareApplication",
       "name": "DigiByte Solo Pool",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
       "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
-      "softwareVersion": "0.1.0",
+      "softwareVersion": "0.1.2",
       "url": "https://github.com/DeepDance77/digibyte-solo-pool",
-      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "downloadUrl": "https://github.com/DeepDance77/deepdance-solo-pools-store",
       "image": "https://deepdance77.github.io/icons/digibyte.svg",
       "author": {
        "@id": "https://deepdance77.github.io/#author"
@@ -117,16 +141,16 @@
     },
     {
      "@type": "ListItem",
-     "position": 3,
+     "position": 4,
      "item": {
       "@type": "SoftwareApplication",
       "name": "eCash Solo Pool",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
       "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
-      "softwareVersion": "0.1.8",
+      "softwareVersion": "0.1.10",
       "url": "https://github.com/DeepDance77/ecash-solo-pool",
-      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "downloadUrl": "https://github.com/DeepDance77/deepdance-solo-pools-store",
       "image": "https://deepdance77.github.io/icons/ecash.svg",
       "author": {
        "@id": "https://deepdance77.github.io/#author"
@@ -141,16 +165,16 @@
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "item": {
       "@type": "SoftwareApplication",
       "name": "Bitcoin Cash Solo Pool",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
       "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
-      "softwareVersion": "0.1.0",
+      "softwareVersion": "0.1.2",
       "url": "https://github.com/DeepDance77/bitcoincash-solo-pool",
-      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "downloadUrl": "https://github.com/DeepDance77/deepdance-solo-pools-store",
       "image": "https://deepdance77.github.io/icons/bitcoincash.svg",
       "author": {
        "@id": "https://deepdance77.github.io/#author"
@@ -165,16 +189,16 @@
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "SoftwareApplication",
       "name": "Bitcoin Cash II Solo Pool",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Cryptocurrency solo mining pool and full node",
       "operatingSystem": "umbrelOS, 5tratumOS (Raspberry Pi 5, ARM64)",
-      "softwareVersion": "0.1.0",
+      "softwareVersion": "0.1.2",
       "url": "https://github.com/DeepDance77/bch2-solo-pool",
-      "downloadUrl": "https://github.com/DeepDance77/peercoin-solo-pool-store",
+      "downloadUrl": "https://github.com/DeepDance77/deepdance-solo-pools-store",
       "image": "https://deepdance77.github.io/icons/bch2.svg",
       "author": {
        "@id": "https://deepdance77.github.io/#author"
@@ -197,13 +221,13 @@
      "@type": "HowToStep",
      "position": 1,
      "name": "Pi vorbereiten",
-     "text": "Raspberry Pi 5 mit 8 GB, eine SSD (NVMe empfohlen, die Blockchains sind groß) und umbrelOS oder 5tratumOS."
+     "text": "Raspberry Pi 5 mit 8 GB, eine SSD (NVMe empfohlen, die Blockchains sind groß, für Bitcoin mindestens 1 TB) und umbrelOS oder 5tratumOS."
     },
     {
      "@type": "HowToStep",
      "position": 2,
      "name": "Store hinzufügen",
-     "text": "Öffne den App Store deines Systems und füge den Community-Store mit dieser URL hinzu: https://github.com/DeepDance77/peercoin-solo-pool-store"
+     "text": "Öffne den App Store deines Systems und füge den Community-Store mit dieser URL hinzu: https://github.com/DeepDance77/deepdance-solo-pools-store"
     },
     {
      "@type": "HowToStep",
@@ -259,7 +283,7 @@
      "name": "Wie installiere ich einen Solo-Pool unter umbrelOS?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Füge im App Store den Community-Store https://github.com/DeepDance77/peercoin-solo-pool-store hinzu, installiere die App für deinen Coin, warte, bis die Node synchron ist, und trag im Dashboard deine Auszahlungsadresse ein."
+      "text": "Füge im App Store den Community-Store https://github.com/DeepDance77/deepdance-solo-pools-store hinzu, installiere die App für deinen Coin, warte, bis die Node synchron ist, und trag im Dashboard deine Auszahlungsadresse ein."
      }
     },
     {
@@ -280,10 +304,18 @@
     },
     {
      "@type": "Question",
+     "name": "Kann ich mit einem Bitaxe Bitcoin solo minen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Installiere die Bitcoin-App, trag deine BTC-Adresse ein und richte den Bitaxe auf Port 9881. Mit rund 1 TH/s ist die Chance auf einen Bitcoin-Block sehr klein, aber wenn es klappt, gehört dir die ganze Belohnung. Bei kleineren Coins wie Peercoin oder eCash ist die Chance deutlich höher."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Kann ich mehrere Coins gleichzeitig minen?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Du kannst alle fünf Apps parallel installieren, jede hat eigene Ports. Ein einzelner Miner arbeitet aber immer nur für einen Pool gleichzeitig."
+      "text": "Du kannst alle sechs Apps parallel installieren, jede hat eigene Ports. Ein einzelner Miner arbeitet aber immer nur für einen Pool gleichzeitig."
      }
     }
    ]
@@ -296,17 +328,17 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="top">
   <a class="brand" href="https://deepdance77.github.io/"><img src="favicon.svg" alt="" width="28" height="28">DeepDance Solo Pools</a>
-  <nav><a href="en/" hreflang="en" lang="en" aria-label="English">EN</a><a href="https://github.com/DeepDance77/peercoin-solo-pool-store" data-goatcounter-click="klick-store-oeffnen-nav-de">GitHub</a></nav>
+  <nav><a href="en/" hreflang="en" lang="en" aria-label="English">EN</a><a href="https://github.com/DeepDance77/deepdance-solo-pools-store" data-goatcounter-click="klick-store-oeffnen-nav-de">GitHub</a></nav>
 </header>
 <main id="main">
 <section class="hero">
   <div class="hero-text">
     <p class="runs"><span class="dot" aria-hidden="true"></span>Läuft auf umbrelOS und 5tratumOS</p>
     <h1>Dein eigener Solo-Mining-Pool auf dem Raspberry Pi 5</h1>
-    <p class="lead">Full Node und Stratum-Pool in einer App, für Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Kostenlos und ohne Pool-Gebühr: Findet dein Bitaxe oder NerdQAxe einen Block, geht die komplette Belohnung an deine Adresse.</p>
+    <p class="lead">Full Node und Stratum-Pool in einer App, für Bitcoin, Peercoin, DigiByte, eCash, Bitcoin Cash und Bitcoin Cash II. Kostenlos und ohne Pool-Gebühr: Findet dein Bitaxe oder NerdQAxe einen Block, geht die komplette Belohnung an deine Adresse.</p>
     <div class="ctas">
-      <a class="btn primary" href="https://github.com/DeepDance77/peercoin-solo-pool-store" data-goatcounter-click="klick-store-oeffnen-de" data-goatcounter-title="Store öffnen (Hero, de)">Store auf GitHub öffnen</a>
-      <button type="button" class="btn ghost copy" data-copy="https://github.com/DeepDance77/peercoin-solo-pool-store" data-goatcounter-click="klick-url-kopieren-hero-de" data-goatcounter-title="Store-URL kopiert (Hero, de)">Store-URL kopieren</button>
+      <a class="btn primary" href="https://github.com/DeepDance77/deepdance-solo-pools-store" data-goatcounter-click="klick-store-oeffnen-de" data-goatcounter-title="Store öffnen (Hero, de)">Store auf GitHub öffnen</a>
+      <button type="button" class="btn ghost copy" data-copy="https://github.com/DeepDance77/deepdance-solo-pools-store" data-goatcounter-click="klick-url-kopieren-hero-de" data-goatcounter-title="Store-URL kopiert (Hero, de)">Store-URL kopieren</button>
     </div>
   </div>
   <div class="hero-visual"><svg class="hero-art" viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="art-title">
@@ -412,44 +444,51 @@
 </section>
 
 <section class="apps" id="apps">
-  <h2>Fünf Coins, fünf Apps</h2>
-  <p class="intro">Jede App bringt eine eigene Full Node und einen Stratum-V1-Solo-Pool für SHA256d-Miner mit. Alle fünf laufen nebeneinander auf demselben Pi, jede mit eigenen Ports.</p>
+  <h2>Sechs Coins, sechs Apps</h2>
+  <p class="intro">Jede App bringt eine eigene Full Node und einen Stratum-V1-Solo-Pool für SHA256d-Miner mit. Alle sechs laufen nebeneinander auf demselben Pi, jede mit eigenen Ports.</p>
   <div class="tablewrap"><table>
   <thead><tr><th scope="col">Coin</th><th scope="col">Full Node</th><th scope="col">Stratum-Port</th><th scope="col">Dashboard</th><th scope="col">Version</th><th scope="col"></th></tr></thead>
   <tbody><tr>
-  <th scope="row"><img src="icons/peercoin.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">Peercoin<small>PPC</small></span></th>
+  <th scope="row"><img src="icons/bitcoin.svg" alt="" width="56" height="56" loading="lazy"><span class="cn">Bitcoin<small>BTC</small><span class="note">Neu. Die Blockchain ist sehr groß, plane mindestens 1 TB SSD ein.</span></span></th>
+  <td data-l="Full Node">Bitcoin Core 32.1</td>
+  <td data-l="Stratum-Port"><code>9881</code></td>
+  <td data-l="Dashboard"><code>8785</code></td>
+  <td data-l="Version">0.1.2</td>
+  <td class="links"><a href="https://github.com/DeepDance77/bitcoin-solo-pool" data-goatcounter-click="klick-code-bitcoin">Code</a><a href="https://github.com/DeepDance77/bitcoin-solo-pool/issues" data-goatcounter-click="klick-fehler-bitcoin">Fehler melden</a></td>
+</tr><tr>
+  <th scope="row"><img src="icons/peercoin.svg" alt="" width="56" height="56" loading="lazy"><span class="cn">Peercoin<small>PPC</small></span></th>
   <td data-l="Full Node">Peercoin Core 0.15.3</td>
   <td data-l="Stratum-Port"><code>9876</code></td>
   <td data-l="Dashboard"><code>8780</code></td>
-  <td data-l="Version">0.2.8</td>
+  <td data-l="Version">0.2.10</td>
   <td class="links"><a href="https://github.com/DeepDance77/peercoin-solo-pool" data-goatcounter-click="klick-code-peercoin">Code</a><a href="https://github.com/DeepDance77/peercoin-solo-pool/issues" data-goatcounter-click="klick-fehler-peercoin">Fehler melden</a></td>
 </tr><tr>
-  <th scope="row"><img src="icons/digibyte.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">DigiByte<small>DGB</small><span class="note">Nur der SHA256d-Algorithmus von DigiByte.</span></span></th>
+  <th scope="row"><img src="icons/digibyte.svg" alt="" width="56" height="56" loading="lazy"><span class="cn">DigiByte<small>DGB</small><span class="note">Nur der SHA256d-Algorithmus von DigiByte.</span></span></th>
   <td data-l="Full Node">DigiByte Core 9.26.7</td>
   <td data-l="Stratum-Port"><code>9878</code></td>
   <td data-l="Dashboard"><code>8782</code></td>
-  <td data-l="Version">0.1.0</td>
+  <td data-l="Version">0.1.2</td>
   <td class="links"><a href="https://github.com/DeepDance77/digibyte-solo-pool" data-goatcounter-click="klick-code-digibyte">Code</a><a href="https://github.com/DeepDance77/digibyte-solo-pool/issues" data-goatcounter-click="klick-fehler-digibyte">Fehler melden</a></td>
 </tr><tr>
-  <th scope="row"><img src="icons/ecash.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">eCash<small>XEC</small></span></th>
+  <th scope="row"><img src="icons/ecash.svg" alt="" width="56" height="56" loading="lazy"><span class="cn">eCash<small>XEC</small></span></th>
   <td data-l="Full Node">Bitcoin ABC 0.34.6</td>
   <td data-l="Stratum-Port"><code>9877</code></td>
   <td data-l="Dashboard"><code>8781</code></td>
-  <td data-l="Version">0.1.8</td>
+  <td data-l="Version">0.1.10</td>
   <td class="links"><a href="https://github.com/DeepDance77/ecash-solo-pool" data-goatcounter-click="klick-code-ecash">Code</a><a href="https://github.com/DeepDance77/ecash-solo-pool/issues" data-goatcounter-click="klick-fehler-ecash">Fehler melden</a></td>
 </tr><tr>
-  <th scope="row"><img src="icons/bitcoincash.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">Bitcoin Cash<small>BCH</small></span></th>
+  <th scope="row"><img src="icons/bitcoincash.svg" alt="" width="56" height="56" loading="lazy"><span class="cn">Bitcoin Cash<small>BCH</small></span></th>
   <td data-l="Full Node">Bitcoin Cash Node 29.2.0</td>
   <td data-l="Stratum-Port"><code>9879</code></td>
   <td data-l="Dashboard"><code>8783</code></td>
-  <td data-l="Version">0.1.0</td>
+  <td data-l="Version">0.1.2</td>
   <td class="links"><a href="https://github.com/DeepDance77/bitcoincash-solo-pool" data-goatcounter-click="klick-code-bitcoincash">Code</a><a href="https://github.com/DeepDance77/bitcoincash-solo-pool/issues" data-goatcounter-click="klick-fehler-bitcoincash">Fehler melden</a></td>
 </tr><tr>
-  <th scope="row"><img src="icons/bch2.svg" alt="" width="40" height="40" loading="lazy"><span class="cn">Bitcoin Cash II<small>BCH2</small><span class="note">Junges Projekt (Start 2026), der Wert eines Blocks ist unsicher.</span></span></th>
+  <th scope="row"><img src="icons/bch2.svg" alt="" width="56" height="56" loading="lazy"><span class="cn">Bitcoin Cash II<small>BCH2</small><span class="note">Junges Projekt (Start 2026), der Wert eines Blocks ist unsicher.</span></span></th>
   <td data-l="Full Node">Bitcoin Cash II Core 27.0.4</td>
   <td data-l="Stratum-Port"><code>9880</code></td>
   <td data-l="Dashboard"><code>8784</code></td>
-  <td data-l="Version">0.1.0</td>
+  <td data-l="Version">0.1.2</td>
   <td class="links"><a href="https://github.com/DeepDance77/bch2-solo-pool" data-goatcounter-click="klick-code-bch2">Code</a><a href="https://github.com/DeepDance77/bch2-solo-pool/issues" data-goatcounter-click="klick-fehler-bch2">Fehler melden</a></td>
 </tr></tbody>
   </table></div>
@@ -462,9 +501,9 @@
 
 <section class="steps" id="start">
   <h2>So startest du</h2>
-  <ol><li><h3>Pi vorbereiten</h3><p>Raspberry Pi 5 mit 8 GB, eine SSD (NVMe empfohlen, die Blockchains sind groß) und umbrelOS oder 5tratumOS.</p></li><li><h3>Store hinzufügen</h3><p>Öffne den App Store deines Systems und füge den Community-Store mit dieser URL hinzu:</p><div class="urlbox"><code>https://github.com/DeepDance77/peercoin-solo-pool-store</code><button type="button" class="copy" data-copy="https://github.com/DeepDance77/peercoin-solo-pool-store" data-goatcounter-click="klick-url-kopieren-anleitung-de" data-goatcounter-title="Store-URL kopiert (Anleitung, de)">Store-URL kopieren</button></div></li><li><h3>App installieren</h3><p>Wähle deinen Coin aus „DeepDance Solo Pools“ und installiere ihn. Die Node lädt dann die ganze Blockchain, das dauert Stunden bis Tage.</p></li><li><h3>Miner verbinden</h3><p>Trag im Dashboard deine Auszahlungsadresse ein und richte deinen Miner auf den Pool:</p><pre class="conf"><span class="k">URL</span>       stratum+tcp://&lt;IP-des-Pi&gt;:&lt;Port&gt;
+  <ol><li><h3>Pi vorbereiten</h3><p>Raspberry Pi 5 mit 8 GB, eine SSD (NVMe empfohlen, die Blockchains sind groß, für Bitcoin mindestens 1 TB) und umbrelOS oder 5tratumOS.</p></li><li><h3>Store hinzufügen</h3><p>Öffne den App Store deines Systems und füge den Community-Store mit dieser URL hinzu:</p><div class="urlbox"><code>https://github.com/DeepDance77/deepdance-solo-pools-store</code><button type="button" class="copy" data-copy="https://github.com/DeepDance77/deepdance-solo-pools-store" data-goatcounter-click="klick-url-kopieren-anleitung-de" data-goatcounter-title="Store-URL kopiert (Anleitung, de)">Store-URL kopieren</button></div></li><li><h3>App installieren</h3><p>Wähle deinen Coin aus „DeepDance Solo Pools“ und installiere ihn. Die Node lädt dann die ganze Blockchain, das dauert Stunden bis Tage.</p></li><li><h3>Miner verbinden</h3><p>Trag im Dashboard deine Auszahlungsadresse ein und richte deinen Miner auf den Pool:</p><pre class="conf"><span class="k">URL</span>       stratum+tcp://&lt;IP-des-Pi&gt;:&lt;Port&gt;
 <span class="k">Benutzer</span>  &lt;Adresse&gt;.&lt;Workername&gt;
-<span class="k">Passwort</span>  x</pre><ul class="ports"><li><span>Peercoin</span><code>9876</code><span class="addr">PPC-Adresse</span></li><li><span>DigiByte</span><code>9878</code><span class="addr">DGB-Adresse (D…, S… oder dgb1…)</span></li><li><span>eCash</span><code>9877</code><span class="addr">XEC-Adresse ohne „ecash:“</span></li><li><span>Bitcoin Cash</span><code>9879</code><span class="addr">BCH-Adresse ohne „bitcoincash:“</span></li><li><span>Bitcoin Cash II</span><code>9880</code><span class="addr">BCH2-Adresse ohne „bitcoincashii:“</span></li></ul></li></ol>
+<span class="k">Passwort</span>  x</pre><ul class="ports"><li><span>Bitcoin</span><code>9881</code><span class="addr">BTC-Adresse (bc1…, 3… oder 1…)</span></li><li><span>Peercoin</span><code>9876</code><span class="addr">PPC-Adresse</span></li><li><span>DigiByte</span><code>9878</code><span class="addr">DGB-Adresse (D…, S… oder dgb1…)</span></li><li><span>eCash</span><code>9877</code><span class="addr">XEC-Adresse ohne „ecash:“</span></li><li><span>Bitcoin Cash</span><code>9879</code><span class="addr">BCH-Adresse ohne „bitcoincash:“</span></li><li><span>Bitcoin Cash II</span><code>9880</code><span class="addr">BCH2-Adresse ohne „bitcoincashii:“</span></li></ul></li></ol>
 </section>
 
 <section class="split">
@@ -475,20 +514,20 @@
 <section class="more">
   <h2>Dein Coin fehlt?</h2>
   <p>Ich baue gern weitere Solo-Pool-Nodes. Schreib einfach, welchen SHA256d-Coin du brauchst.</p>
-  <a class="btn primary" href="https://github.com/DeepDance77/peercoin-solo-pool-store/issues/new?title=Coin-Wunsch%3A%20" data-goatcounter-click="klick-coin-wunsch-de">Coin vorschlagen</a>
+  <a class="btn primary" href="https://github.com/DeepDance77/deepdance-solo-pools-store/issues/new?title=Coin-Wunsch%3A%20" data-goatcounter-click="klick-coin-wunsch-de">Coin vorschlagen</a>
 </section>
 
 <section class="faq" id="faq">
   <h2>Häufige Fragen</h2>
-  <details><summary>Was ist ein Solo-Mining-Pool?</summary><p>Ein Pool, der nur für dich arbeitet. Er verteilt die Arbeit deiner eigenen Full Node an deine Miner. Findet einer davon einen gültigen Block, bekommst du die ganze Belohnung, statt sie mit anderen zu teilen.</p></details><details><summary>Kostet das etwas?</summary><p>Nein. Die Apps sind für private, nichtkommerzielle Nutzung kostenlos, und es gibt keine Pool-Gebühr. 100 % der Block-Belohnung gehen an deine Adresse.</p></details><details><summary>Läuft das auf einem Raspberry Pi 5 mit 8 GB?</summary><p>Ja, dafür sind die Apps gebaut (ARM64). Nimm eine SSD, am besten per NVMe, weil die Blockchains viel Platz brauchen. Die Apps laufen unter umbrelOS und 5tratumOS.</p></details><details><summary>Welche Miner kann ich anschließen?</summary><p>Jeden SHA256d-Miner mit Stratum V1, zum Beispiel Bitaxe Gamma 601, NerdQAxe++, NerdAxe, Antminer oder Whatsminer.</p></details><details><summary>Wie installiere ich einen Solo-Pool unter umbrelOS?</summary><p>Füge im App Store den Community-Store https://github.com/DeepDance77/peercoin-solo-pool-store hinzu, installiere die App für deinen Coin, warte, bis die Node synchron ist, und trag im Dashboard deine Auszahlungsadresse ein.</p></details><details><summary>Wie lange dauert die Synchronisation?</summary><p>Je nach Coin viele Stunden bis einige Tage. Der Pool verteilt erst Arbeit, wenn die Node synchron ist und eine Auszahlungsadresse eingetragen ist.</p></details><details><summary>Wie hoch ist die Chance, einen Block zu finden?</summary><p>Das hängt von deiner Hashrate im Verhältnis zur Gesamt-Hashrate des Netzes ab. Solo-Mining mit kleinen Minern ist eine Lotterie: Lange passiert nichts, und ein Treffer bringt die volle Belohnung.</p></details><details><summary>Kann ich mehrere Coins gleichzeitig minen?</summary><p>Du kannst alle fünf Apps parallel installieren, jede hat eigene Ports. Ein einzelner Miner arbeitet aber immer nur für einen Pool gleichzeitig.</p></details>
+  <details><summary>Was ist ein Solo-Mining-Pool?</summary><p>Ein Pool, der nur für dich arbeitet. Er verteilt die Arbeit deiner eigenen Full Node an deine Miner. Findet einer davon einen gültigen Block, bekommst du die ganze Belohnung, statt sie mit anderen zu teilen.</p></details><details><summary>Kostet das etwas?</summary><p>Nein. Die Apps sind für private, nichtkommerzielle Nutzung kostenlos, und es gibt keine Pool-Gebühr. 100 % der Block-Belohnung gehen an deine Adresse.</p></details><details><summary>Läuft das auf einem Raspberry Pi 5 mit 8 GB?</summary><p>Ja, dafür sind die Apps gebaut (ARM64). Nimm eine SSD, am besten per NVMe, weil die Blockchains viel Platz brauchen. Die Apps laufen unter umbrelOS und 5tratumOS.</p></details><details><summary>Welche Miner kann ich anschließen?</summary><p>Jeden SHA256d-Miner mit Stratum V1, zum Beispiel Bitaxe Gamma 601, NerdQAxe++, NerdAxe, Antminer oder Whatsminer.</p></details><details><summary>Wie installiere ich einen Solo-Pool unter umbrelOS?</summary><p>Füge im App Store den Community-Store https://github.com/DeepDance77/deepdance-solo-pools-store hinzu, installiere die App für deinen Coin, warte, bis die Node synchron ist, und trag im Dashboard deine Auszahlungsadresse ein.</p></details><details><summary>Wie lange dauert die Synchronisation?</summary><p>Je nach Coin viele Stunden bis einige Tage. Der Pool verteilt erst Arbeit, wenn die Node synchron ist und eine Auszahlungsadresse eingetragen ist.</p></details><details><summary>Wie hoch ist die Chance, einen Block zu finden?</summary><p>Das hängt von deiner Hashrate im Verhältnis zur Gesamt-Hashrate des Netzes ab. Solo-Mining mit kleinen Minern ist eine Lotterie: Lange passiert nichts, und ein Treffer bringt die volle Belohnung.</p></details><details><summary>Kann ich mit einem Bitaxe Bitcoin solo minen?</summary><p>Ja. Installiere die Bitcoin-App, trag deine BTC-Adresse ein und richte den Bitaxe auf Port 9881. Mit rund 1 TH/s ist die Chance auf einen Bitcoin-Block sehr klein, aber wenn es klappt, gehört dir die ganze Belohnung. Bei kleineren Coins wie Peercoin oder eCash ist die Chance deutlich höher.</p></details><details><summary>Kann ich mehrere Coins gleichzeitig minen?</summary><p>Du kannst alle sechs Apps parallel installieren, jede hat eigene Ports. Ein einzelner Miner arbeitet aber immer nur für einen Pool gleichzeitig.</p></details>
 </section>
 </main>
 <footer>
   <p>Kostenlos für private, nichtkommerzielle Nutzung (PolyForm Strict License 1.0.0).</p>
   <p>Unabhängiges Projekt. Kein offizielles Produkt von Umbrel, 5tratumOS, Bitaxe, NerdQAxe, Raspberry Pi oder den Coin-Projekten.</p>
   <p>Anonyme Besucherzählung mit GoatCounter: ohne Cookies, ohne Speicherung von IP-Adressen.</p>
-  <p>Stand: <time datetime="2026-12-06">2026-12-06</time></p>
-  <p><a href="https://github.com/DeepDance77/peercoin-solo-pool-store">github.com/DeepDance77/peercoin-solo-pool-store</a></p>
+  <p>Stand: <time datetime="2026-12-07">2026-12-07</time></p>
+  <p><a href="https://github.com/DeepDance77/deepdance-solo-pools-store">github.com/DeepDance77/deepdance-solo-pools-store</a></p>
 </footer>
 <div class="toast" role="status" aria-live="polite"></div>
 <script>
