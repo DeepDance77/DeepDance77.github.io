@@ -1,22 +1,21 @@
-# DeepDance Solo Pools
+# CoinNodeOS & DeepDance Solo Pools
 
-> Free solo mining pool + full node apps for the Raspberry Pi 5 (8 GB) on umbrelOS and 5tratumOS. Coins: Bitcoin (BTC), Peercoin (PPC), DigiByte (DGB, SHA256d), eCash (XEC), Bitcoin Cash (BCH), Bitcoin Cash II (BCH2). 0% pool fee: the full block reward goes to the miner's own address. Works with any SHA256d Stratum V1 miner (Bitaxe Gamma 601, NerdQAxe++, NerdAxe, Antminer, Whatsminer).
+> CoinNodeOS is a free, lean Linux system for coin nodes and solo mining on the Raspberry Pi 5 (8 GB) and x86_64 UEFI PCs (current version 0.4.4, beta). Web interface with a fleet overview (total hashrate and every Bitaxe/NerdQAxe miner with temperature, power, J/TH, shares, best difficulty), an app store (Umbrel format) with solo pool + full node apps, external SSD storage, node backup/restore without resync, Tailscale remote access, WiFi, kiosk mode, browser console, SSH, updates with rollback, German and English UI. Solo pools: Bitcoin, Peercoin, DigiByte (SHA256d), eCash, Bitcoin Cash, Bitcoin Cash II. 0% pool fee, the full block reward goes to the miner's own address. The apps also run on umbrelOS and 5tratumOS.
 
-Install: add the community app store https://github.com/DeepDance77/deepdance-solo-pools-store in umbrelOS or 5tratumOS, install the coin app, let the node sync, set the payout address in the dashboard, point the miner at stratum+tcp://<pi-ip>:<port> with user <address>.<worker> and password x.
+Download: https://github.com/DeepDance77/CoinNodeOS/releases (Pi: coinnodeos-<version>-pi-arm64.img.xz; PC: coinnodeos-<version>-pc-installer-amd64.img.xz). Support: CoinNodeOS Discord https://discord.gg/Bw8VhQfkSX (only admin: DeepDance1977). Maintainer: DeepDance77.
 
-Status: beta, actively maintained; test coverage documented per repository. License: free for private, non-commercial use (PolyForm Strict 1.0.0). Maintainer: DeepDance77 on GitHub. Requests for more coins via GitHub issues.
+## Solo pool apps
 
-## Apps
-
-- [Bitcoin Solo Pool](https://github.com/DeepDance77/bitcoin-solo-pool): BTC, Bitcoin Core 32.1, Stratum port 9881, dashboard port 8785, app version 0.1.2
-- [Peercoin Solo Pool](https://github.com/DeepDance77/peercoin-solo-pool): PPC, Peercoin Core 0.15.3, Stratum port 9876, dashboard port 8780, app version 0.2.10
-- [DigiByte Solo Pool](https://github.com/DeepDance77/digibyte-solo-pool): DGB, DigiByte Core 9.26.7, Stratum port 9878, dashboard port 8782, app version 0.1.2
-- [eCash Solo Pool](https://github.com/DeepDance77/ecash-solo-pool): XEC, Bitcoin ABC 0.34.6, Stratum port 9877, dashboard port 8781, app version 0.1.10
-- [Bitcoin Cash Solo Pool](https://github.com/DeepDance77/bitcoincash-solo-pool): BCH, Bitcoin Cash Node 29.2.0, Stratum port 9879, dashboard port 8783, app version 0.1.2
-- [Bitcoin Cash II Solo Pool](https://github.com/DeepDance77/bch2-solo-pool): BCH2, Bitcoin Cash II Core 27.0.4, Stratum port 9880, dashboard port 8784, app version 0.1.2
+- [Bitcoin Solo Pool](https://github.com/DeepDance77/bitcoin-solo-pool): BTC, Bitcoin Core 32.1, Stratum port 9881, dashboard 8785, version 0.1.2
+- [Peercoin Solo Pool](https://github.com/DeepDance77/peercoin-solo-pool): PPC, Peercoin Core 0.15.3, Stratum port 9876, dashboard 8780, version 0.2.10
+- [DigiByte Solo Pool](https://github.com/DeepDance77/digibyte-solo-pool): DGB, DigiByte Core 9.26.7, Stratum port 9878, dashboard 8782, version 0.1.2
+- [eCash Solo Pool](https://github.com/DeepDance77/ecash-solo-pool): XEC, Bitcoin ABC 0.34.6, Stratum port 9877, dashboard 8781, version 0.1.10
+- [Bitcoin Cash Solo Pool](https://github.com/DeepDance77/bitcoincash-solo-pool): BCH, Bitcoin Cash Node 29.2.0, Stratum port 9879, dashboard 8783, version 0.1.2
+- [Bitcoin Cash II Solo Pool](https://github.com/DeepDance77/bch2-solo-pool): BCH2, Bitcoin Cash II Core 27.0.4, Stratum port 9880, dashboard 8784, version 0.1.2
 
 ## Pages
 
-- [Deutsch](https://deepdance77.github.io/): Landingpage auf Deutsch
-- [English](https://deepdance77.github.io/en/): English landing page
-- [App store repository](https://github.com/DeepDance77/deepdance-solo-pools-store): umbrel-app-store.yml and all app manifests
+- [Deutsch](https://deepdance77.github.io/)
+- [English](https://deepdance77.github.io/en/)
+- [CoinNodeOS on GitHub](https://github.com/DeepDance77/CoinNodeOS)
+- [Solo pools store](https://github.com/DeepDance77/deepdance-solo-pools-store)
