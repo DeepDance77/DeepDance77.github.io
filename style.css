@@ -172,3 +172,11 @@ footer a{color:var(--muted)}
   .ports{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* difficulty */
+.kicker{display:inline-block;font-weight:700;font-size:.85rem;color:var(--gold);border:1px solid rgba(253,230,138,.35);background:rgba(253,230,138,.08);border-radius:999px;padding:.15rem .7rem;margin-bottom:1rem}
+.ticks{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem}
+.ticks li{position:relative;padding-left:1.7rem;color:var(--soft)}
+.ticks li::before{content:"";position:absolute;left:0;top:.45em;width:.95rem;height:.55rem;border-left:2.5px solid var(--cyan);border-bottom:2.5px solid var(--cyan);transform:rotate(-45deg)}
+.duo.diff{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+@media (max-width:1000px){.duo.diff{grid-template-columns:1fr}}
