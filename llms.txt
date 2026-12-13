@@ -1,6 +1,6 @@
 # CoinNodeOS & DeepDance Solo Pools
 
-> CoinNodeOS is a free, lean Linux system for coin nodes and solo mining on the Raspberry Pi 5 (8 GB) and x86_64 UEFI PCs (current version 0.4.5, beta). Web interface with a fleet overview (total hashrate and every Bitaxe/NerdQAxe miner with temperature, power, J/TH, shares, best difficulty), a Difficulty tab comparing all mined coins (difficulty, block reward, price, time to block, daily chance, income after power costs), an app store (Umbrel format) with solo pool + full node apps, external SSD storage, node backup/restore without resync, Tailscale remote access, WiFi, kiosk mode, browser console, SSH, updates with rollback, German and English UI. Solo pools: Bitcoin, Peercoin, DigiByte (SHA256d), eCash, Bitcoin Cash, Bitcoin Cash II. 0% pool fee, the full block reward goes to the miner's own address. The apps also run on umbrelOS and 5tratumOS.
+> CoinNodeOS is a free, lean Linux system for coin nodes and solo mining on the Raspberry Pi 5 (8 GB) and x86_64 UEFI PCs (current version 0.4.7, beta). Web interface with a fleet overview (total hashrate and every Bitaxe/NerdQAxe miner with temperature, power, J/TH, shares, best difficulty), a Difficulty tab comparing all mined coins (difficulty, block reward, price, time to block, daily chance, income after power costs), an app store (Umbrel format) with solo pool + full node apps, external SSD storage, node backup/restore without resync, Tailscale remote access, WiFi, kiosk mode, browser console, SSH, updates with rollback, German and English UI, a 'Blocks and luck' view with every found block, round effort and best share. Solo pools: Bitcoin, Peercoin, DigiByte (SHA256d), eCash, Bitcoin Cash, Bitcoin Cash II. 0% pool fee, the full block reward goes to the miner's own address. The apps also run on umbrelOS and 5tratumOS.
 
 Download: https://github.com/DeepDance77/CoinNodeOS/releases (Pi: coinnodeos-<version>-pi-arm64.img.xz; PC: coinnodeos-<version>-pc-installer-amd64.img.xz). Support: CoinNodeOS Discord https://discord.gg/Bw8VhQfkSX (only admin: DeepDance1977). Maintainer: DeepDance77.
 
@@ -12,6 +12,7 @@ Download: https://github.com/DeepDance77/CoinNodeOS/releases (Pi: coinnodeos-<ve
 - [eCash Solo Pool](https://github.com/DeepDance77/ecash-solo-pool): XEC, Bitcoin ABC 0.34.6, Stratum port 9877, dashboard 8781, version 0.1.10
 - [Bitcoin Cash Solo Pool](https://github.com/DeepDance77/bitcoincash-solo-pool): BCH, Bitcoin Cash Node 29.2.0, Stratum port 9879, dashboard 8783, version 0.1.2
 - [Bitcoin Cash II Solo Pool](https://github.com/DeepDance77/bch2-solo-pool): BCH2, Bitcoin Cash II Core 27.0.4, Stratum port 9880, dashboard 8784, version 0.1.2
+- [ControlMyMiner](https://github.com/DeepDance77/control-my-miner): app to control Bitaxe/NerdQAxe miners (pool library with address check, setups/snapshots, overclocking with safety limits, NerdQAxe++ dual pool), port 8786, version 0.2.0, German and English
 
 ## Pages
 

@@ -39,7 +39,7 @@ main>section{max-width:1240px;margin:0 auto;padding:clamp(3rem,7vw,6rem) clamp(1
 .hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(2rem,4vw,4rem);align-items:center;padding-top:clamp(2rem,5vw,4.5rem)!important}
 .ver{display:flex;align-items:center;gap:.6rem;color:var(--muted);font-weight:600;font-size:.95rem;margin-bottom:1.4rem}
 .pill{background:rgba(253,230,138,.12);color:var(--gold);border:1px solid rgba(253,230,138,.35);border-radius:999px;padding:.1rem .6rem;font-size:.8rem;font-weight:700}
-.hero h1{font-size:clamp(2.2rem,3.7vw,3.5rem);font-weight:900;font-stretch:112%;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+.hero h1{font-size:clamp(2.1rem,3.2vw,3.15rem);font-weight:900;font-stretch:112%;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
 .lead{font-size:clamp(1.08rem,1.5vw,1.25rem);color:var(--soft);max-width:44ch}
 .dls{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
 .dl{display:flex;flex-direction:column;gap:.1rem;padding:.85rem 1.3rem;border-radius:12px;text-decoration:none;min-width:15rem}
@@ -180,3 +180,13 @@ footer a{color:var(--muted)}
 .ticks li::before{content:"";position:absolute;left:0;top:.45em;width:.95rem;height:.55rem;border-left:2.5px solid var(--cyan);border-bottom:2.5px solid var(--cyan);transform:rotate(-45deg)}
 .duo.diff{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
 @media (max-width:1000px){.duo.diff{grid-template-columns:1fr}}
+
+/* ControlMyMiner */
+.cmm-head{display:flex;gap:1.4rem;align-items:flex-start;margin-bottom:2rem}
+.cmm-head img{border-radius:18px;flex:none;box-shadow:0 10px 40px -10px rgba(167,139,250,.6)}
+.cmm-head p{color:var(--soft)}
+.cmm-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,4vw,3.5rem);align-items:start}
+.cmm-shots{display:grid;gap:2rem}
+.cmm .warn{margin-top:2rem;max-width:70ch}
+.cmm .btns{margin-top:1rem}
+@media (max-width:1000px){.cmm-grid{grid-template-columns:1fr}.cmm-head{flex-direction:column}}
