@@ -190,3 +190,9 @@ footer a{color:var(--muted)}
 .cmm .warn{margin-top:2rem;max-width:70ch}
 .cmm .btns{margin-top:1rem}
 @media (max-width:1000px){.cmm-grid{grid-template-columns:1fr}.cmm-head{flex-direction:column}}
+
+/* miners table */
+.mt tbody th{font-weight:700;font-stretch:106%;display:table-cell;min-width:13rem}
+.mt tbody td strong{color:var(--cyan);font-weight:700}
+.mt tbody td{color:var(--soft)}
+@media (max-width:700px){.mt tbody th{display:block}}
