@@ -39,7 +39,8 @@
    "url": "https://github.com/DeepDance77",
    "sameAs": [
     "https://github.com/DeepDance77",
-    "https://discord.gg/Bw8VhQfkSX"
+    "https://discord.gg/Bw8VhQfkSX",
+    "https://www.youtube.com/@CoinNodeOS"
    ]
   },
   {
@@ -120,6 +121,20 @@
     "Übertakten mit Schutzgrenzen: liegen Temperatur oder Leistung zweimal über der Grenze, kommen die Originalwerte zurück",
     "NerdQAxe++: Failover oder Dual-Pool mit prozentualer Aufteilung"
    ]
+  },
+  {
+   "@type": "VideoObject",
+   "name": "CoinNodeOS: Free Solo Mining OS for Raspberry Pi 5 & PC (8 Solo Pools, 0% Fee)",
+   "description": "CoinNodeOS ist ein kostenloses System für Coin-Nodes und Solo-Mining auf dem Raspberry Pi 5 und dem PC: Flotten-Übersicht für Bitaxe, NerdQAxe, NMMiner und andere SHA256d-Miner, App Store mit Solo-Pools für Bitcoin, Peercoin, DigiByte, eCash, Bitcoin Cash, BCH2, Bitcoin Silver und Fractal Bitcoin, Hinweis bei neuen Blöcken, ControlMyMiner, Node-Backups, Tailscale. Auf Deutsch und Englisch, 0 % Pool-Gebühr.",
+   "thumbnailUrl": "https://deepdance77.github.io/img/video-poster.webp",
+   "uploadDate": "2026-12-17T21:33:00+01:00",
+   "duration": "PT2M15S",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/GFQtusce8vo",
+   "contentUrl": "https://www.youtube.com/watch?v=GFQtusce8vo",
+   "inLanguage": "en",
+   "author": {
+    "@id": "https://deepdance77.github.io/#author"
+   }
   },
   {
    "@type": "ItemList",
@@ -436,6 +451,15 @@
   </figure>
 </section>
 
+<section class="video" id="video">
+  <div class="video-text"><p class="kicker">Video · 2:15</p><h2>CoinNodeOS in 2 Minuten</h2>
+  <p>Einmal durch alles: Miner-Übersicht, App Store mit acht Solo-Pools, Difficulty, Wallet, Backup und ControlMyMiner. Das Video ist auf Englisch.</p>
+  <p class="yt-links"><a href="https://www.youtube.com/watch?v=GFQtusce8vo" data-goatcounter-click="klick-video-youtube-de">Auf YouTube ansehen</a> <a href="https://www.youtube.com/@CoinNodeOS" data-goatcounter-click="klick-youtube-kanal-de">Kanal @CoinNodeOS</a></p></div>
+  <figure class="shot"><div class="win"><button class="yt" type="button" data-yt="GFQtusce8vo" data-goatcounter-click="klick-video-abspielen-de" aria-label="Video abspielen">
+    <img src="img/video-poster.webp" width="1600" height="900" alt="Startseite von CoinNodeOS im Video" loading="lazy"><span class="play" aria-hidden="true"></span></button></div>
+  <figcaption>Beim Abspielen wird das Video von YouTube geladen (youtube-nocookie.com). Vorher wird nichts an YouTube übertragen.</figcaption></figure>
+</section>
+
 <section class="system" id="system">
   <h2>Ein System, das alles zusammenbringt</h2>
   <p class="intro">Eine Weboberfläche für alles, was ein Home-Miner braucht. Du öffnest sie im Browser, am Handy oder direkt am Monitor des Geräts.</p>
@@ -540,7 +564,7 @@
 <footer>
   <p>CoinNodeOS: Alle Rechte vorbehalten. Die offiziellen Images darfst du kostenlos auf deinen eigenen Geräten nutzen.</p><p>Solo-Pool-Apps: kostenlos für private, nichtkommerzielle Nutzung (PolyForm Strict 1.0.0).</p><p>Unabhängiges Projekt. Kein offizielles Produkt von Raspberry Pi, Umbrel, 5tratumOS, Bitaxe, NerdQAxe, Tailscale oder den Coin-Projekten.</p><p>Anonyme Besucherzählung mit GoatCounter: ohne Cookies, ohne Speicherung von IP-Adressen.</p>
   <p>Stand: <time datetime="2026-12-15">2026-12-15</time></p>
-  <p><a href="https://github.com/DeepDance77/CoinNodeOS">github.com/DeepDance77/CoinNodeOS</a> · <a href="https://github.com/DeepDance77/deepdance-solo-pools-store">deepdance-solo-pools-store</a></p>
+  <p><a href="https://github.com/DeepDance77/CoinNodeOS">github.com/DeepDance77/CoinNodeOS</a> · <a href="https://github.com/DeepDance77/deepdance-solo-pools-store">deepdance-solo-pools-store</a> · <a href="https://www.youtube.com/@CoinNodeOS" data-goatcounter-click="klick-youtube-footer-de">YouTube</a> · <a href="https://discord.gg/Bw8VhQfkSX" data-goatcounter-click="klick-discord-footer-de">Discord</a></p>
 </footer>
 <div class="toast" role="status" aria-live="polite"></div>
 <script>
@@ -548,6 +572,12 @@ document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()
   const t=document.querySelector('.toast');
   try{await navigator.clipboard.writeText(b.dataset.copy);t.textContent="Kopiert";}catch(e){t.textContent=b.dataset.copy;}
   t.classList.add('on');clearTimeout(window.__t);window.__t=setTimeout(()=>t.classList.remove('on'),2200);
+}));
+document.querySelectorAll('button.yt').forEach(b=>b.addEventListener('click',()=>{
+  const f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';
+  f.title='CoinNodeOS video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+  b.replaceWith(f);
 }));
 // neueste Version von GitHub holen, damit die Download-Knöpfe immer aktuell sind
 fetch('https://api.github.com/repos/DeepDance77/CoinNodeOS/releases?per_page=5').then(r=>r.ok?r.json():[]).then(rs=>{
